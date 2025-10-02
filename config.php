@@ -3,7 +3,7 @@
 
 $servername = "localhost";  // หรือ IP ของเซิร์ฟเวอร์
 $username = "root";         // user MySQL ของคุณ
-$password = "";             // รหัสผ่าน MySQL (ถ้าไม่มีปล่อยว่าง)
+$password = "Mbs12345";             // รหัสผ่าน MySQL (ถ้าไม่มีปล่อยว่าง)
 $dbname = "zaisuay";        // ชื่อฐานข้อมูลของโปรเจกต์
 
 // สร้างการเชื่อมต่อ
